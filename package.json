@@ -1,0 +1,25 @@
+{
+  "name": "retool-mcp-server",
+  "version": "1.0.0",
+  "description": "MCP server for Retool API access",
+  "type": "module",
+  "main": "dist/index.js",
+  "bin": {
+    "retool-mcp-server": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node dist/index.js"
+  },
+  "keywords": ["mcp", "retool", "claude"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.0.0"
+  }
+}
